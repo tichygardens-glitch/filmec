@@ -1,7 +1,7 @@
 {
-  "code": 4,
-  "name": "1.3",
-  "apk": "Filmec-1.3.apk",
-  "sha256": "38a145e60275a6aa44e7d7b3de903838a7bbb9b63b5f000d165e0e2e5eaa3510",
-  "notes": "Přehrávání bez VIP, hodnocení na plakátech a hledání nových verzí."
+  "code": 5,
+  "name": "1.4",
+  "apk": "Filmec-1.4.apk",
+  "sha256": "2e1200a478500f229d003560b7766f70886a27a6ccd51a689d39f41a6f21958d",
+  "notes": "Oprava spojení s Webshare po výpadku, návrat úplně nahoru na stránce seriálu a šetřič obrazovky při pauze."
 }

@@ -1,7 +1,7 @@
 {
-  "code": 7,
-  "name": "1.6",
-  "apk": "Filmec-1.6.apk",
-  "sha256": "09318cf376ddcb0eec66d44db48b2afd7e113b74ea4cf648e911bb19170d0f2c",
-  "notes": "Nově zaplacené VIP se pozná samo a Filmec na film čeká trpělivěji."
+  "code": 8,
+  "name": "1.7",
+  "apk": "Filmec-1.7.apk",
+  "sha256": "ac469be49195a68b3b3171868ed1132d6e54299de8d2a68a920acff5e3f02882",
+  "notes": "Rychlejší stahování s VIP: šest spojení najednou a větší zásoba proti sekání."
 }

@@ -1,7 +1,7 @@
 {
-  "code": 6,
-  "name": "1.5",
-  "apk": "Filmec-1.5.apk",
-  "sha256": "c7f7a290c193f8369b2538619e9fe79dea4b8fb18de2a64d86c336da6f2b0f39",
-  "notes": "Když Webshare odpovídá pomalu, Filmec počká a zkusí to znovu místo hlášky o internetu."
+  "code": 7,
+  "name": "1.6",
+  "apk": "Filmec-1.6.apk",
+  "sha256": "09318cf376ddcb0eec66d44db48b2afd7e113b74ea4cf648e911bb19170d0f2c",
+  "notes": "Nově zaplacené VIP se pozná samo a Filmec na film čeká trpělivěji."
 }

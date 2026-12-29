@@ -1,7 +1,7 @@
 {
-  "code": 5,
-  "name": "1.4",
-  "apk": "Filmec-1.4.apk",
-  "sha256": "2e1200a478500f229d003560b7766f70886a27a6ccd51a689d39f41a6f21958d",
-  "notes": "Oprava spojení s Webshare po výpadku, návrat úplně nahoru na stránce seriálu a šetřič obrazovky při pauze."
+  "code": 6,
+  "name": "1.5",
+  "apk": "Filmec-1.5.apk",
+  "sha256": "c7f7a290c193f8369b2538619e9fe79dea4b8fb18de2a64d86c336da6f2b0f39",
+  "notes": "Když Webshare odpovídá pomalu, Filmec počká a zkusí to znovu místo hlášky o internetu."
 }

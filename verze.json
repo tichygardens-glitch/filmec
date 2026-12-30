@@ -1,7 +1,7 @@
 {
-  "code": 9,
-  "name": "1.8",
-  "apk": "Filmec-1.8.apk",
-  "sha256": "a94b0ffb12ae6d7fa30b4feacacd23ed0cf52282ddfe55ea4e9b1c9eb2c64675",
-  "notes": "V Nastavení jde změřit rychlost připojení a vypnout čísla u ovládání filmu."
+  "code": 10,
+  "name": "1.9",
+  "apk": "Filmec-1.9.apk",
+  "sha256": "d7eda2d7c6d981660ad9f5a383c3d0ae120be9f199c1ec93284b1b7c4a468508",
+  "notes": "Nová sekce Dětské: filmy, seriály a české pohádky."
 }

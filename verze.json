@@ -1,7 +1,7 @@
 {
-  "code": 10,
-  "name": "1.9",
-  "apk": "Filmec-1.9.apk",
-  "sha256": "d7eda2d7c6d981660ad9f5a383c3d0ae120be9f199c1ec93284b1b7c4a468508",
-  "notes": "Nová sekce Dětské: filmy, seriály a české pohádky."
+  "code": 11,
+  "name": "2.0",
+  "apk": "Filmec-2.0.apk",
+  "sha256": "02f2964a174dda51b2587f1db6a71b5f670031354e0065aca36b9e5981f83243",
+  "notes": "Nová sekce České: filmy a seriály podle žánrů, pohádky i klasika."
 }

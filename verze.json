@@ -1,7 +1,7 @@
 {
-  "code": 11,
-  "name": "2.0",
-  "apk": "Filmec-2.0.apk",
-  "sha256": "02f2964a174dda51b2587f1db6a71b5f670031354e0065aca36b9e5981f83243",
-  "notes": "Nová sekce České: filmy a seriály podle žánrů, pohádky i klasika."
+  "code": 12,
+  "name": "2.1",
+  "apk": "Filmec-2.1.apk",
+  "sha256": "57de22c011e24fc708dced9e7cec80b061a8c8f6406b4df99247ada3cbc42b11",
+  "notes": "Nové ovládání filmu: šipky doleva a doprava hned posouvají, dolů jsou zvuk, titulky a kvalita. Vybraná položka je vždy žlutá. Přehlednější výběr kvality a rychlejší spuštění filmu."
 }

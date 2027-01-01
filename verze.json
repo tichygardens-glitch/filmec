@@ -1,7 +1,7 @@
 {
-  "code": 12,
-  "name": "2.1",
-  "apk": "Filmec-2.1.apk",
-  "sha256": "57de22c011e24fc708dced9e7cec80b061a8c8f6406b4df99247ada3cbc42b11",
-  "notes": "Nové ovládání filmu: šipky doleva a doprava hned posouvají, dolů jsou zvuk, titulky a kvalita. Vybraná položka je vždy žlutá. Přehlednější výběr kvality a rychlejší spuštění filmu."
+  "code": 13,
+  "name": "2.2",
+  "apk": "Filmec-2.2.apk",
+  "sha256": "1c9aede0a017452f37358c40507931160b17bfe7a7ee9eb255dee2031d5da506",
+  "notes": "Výběr kvality zase s plakátem a rozřazením podle kvality a jazyka. U každé verze je vidět český a anglický zvuk a titulky."
 }

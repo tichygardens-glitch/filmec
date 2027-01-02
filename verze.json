@@ -1,7 +1,7 @@
 {
-  "code": 14,
-  "name": "2.3",
-  "apk": "Filmec-2.3.apk",
-  "sha256": "9f2cd14115ed14e96e3b02d71fdc613dd2e2e7d6f9b108d639ae62743f889aff",
-  "notes": "U rozkoukaného filmu si vybereš, jestli pokračovat od posledního místa, nebo ho pustit od začátku."
+  "code": 15,
+  "name": "2.4",
+  "apk": "Filmec-2.4.apk",
+  "sha256": "29805b598f607d1e308708939701f387f41f345792eebf03962db27ec65d7cf4",
+  "notes": "Nová uvítací obrazovka se zvukem po spuštění, přeskočíš ji libovolným tlačítkem a vypneš v Nastavení. Nová zlatá ikona s jiskrami."
 }

@@ -1,7 +1,7 @@
 {
-  "code": 13,
-  "name": "2.2",
-  "apk": "Filmec-2.2.apk",
-  "sha256": "1c9aede0a017452f37358c40507931160b17bfe7a7ee9eb255dee2031d5da506",
-  "notes": "Výběr kvality zase s plakátem a rozřazením podle kvality a jazyka. U každé verze je vidět český a anglický zvuk a titulky."
+  "code": 14,
+  "name": "2.3",
+  "apk": "Filmec-2.3.apk",
+  "sha256": "9f2cd14115ed14e96e3b02d71fdc613dd2e2e7d6f9b108d639ae62743f889aff",
+  "notes": "U rozkoukaného filmu si vybereš, jestli pokračovat od posledního místa, nebo ho pustit od začátku."
 }
